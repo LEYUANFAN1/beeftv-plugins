@@ -96,7 +96,7 @@
       "id": "beeftv-plugin-market",
       "packageName": "beeftv-plugin-market",
       "name": "插件市场",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "description": "浏览官方推荐列表与 npm 社区插件，一键安装、更新与管理 BeefTV 插件。",
       "author": "BeefTV",
       "category": "system",
@@ -104,9 +104,9 @@
       "repo": "https://github.com/Sunnyender-org/beeftv-plugins/tree/main/plugins/beeftv-plugin-market",
       "homepage": "https://github.com/Sunnyender-org/beeftv-plugins/tree/main/plugins/beeftv-plugin-market",
       "readme": "https://raw.githubusercontent.com/Sunnyender-org/beeftv-plugins/main/plugins/beeftv-plugin-market/README.md",
-      "tarball": "https://github.com/Sunnyender-org/beeftv-plugins/releases/download/v0.3.6/beeftv-plugin-market-0.1.8.tgz",
-      "mirrorTarball": "https://cdn.jsdelivr.net/gh/Sunnyender-org/beeftv-plugins@v0.3.6/dist/beeftv-plugin-market-0.1.8.tgz",
-      "sha256": "ce042f47c158a6559e789475e8718f701cfb4b1c641542f910ff4891be6f622d",
+      "tarball": "https://github.com/Sunnyender-org/beeftv-plugins/releases/download/v0.3.7/beeftv-plugin-market-0.1.9.tgz",
+      "mirrorTarball": "https://cdn.jsdelivr.net/gh/Sunnyender-org/beeftv-plugins@v0.3.7/dist/beeftv-plugin-market-0.1.9.tgz",
+      "sha256": "ea89548c26d97507c882dea6dd745219c7986a0ed5e74fa6d3977ad3587f7c74",
       "tags": [
         "beeftv-plugin",
         "market"
@@ -326,30 +326,6 @@
         "画布节点",
         "商品主图",
         "助手工具"
-      ]
-    },
-    {
-      "id": "beeftv-plugin-haryai",
-      "packageName": "beeftv-plugin-haryai",
-      "name": "HaryAI",
-      "version": "0.3.1",
-      "description": "填一个 HaryAI API Key，一键把 HaryAI 的视频、图片和对话模型（Seedance 2.5、Seedream 5.5、Nano Banana、DeepSeek）同步到模型服务。",
-      "author": "HaryAI",
-      "category": "生成服务",
-      "recommended": false,
-      "repo": "https://github.com/Sunnyender-org/beeftv-plugins/tree/main/plugins/beeftv-plugin-haryai",
-      "readme": "https://raw.githubusercontent.com/Sunnyender-org/beeftv-plugins/main/plugins/beeftv-plugin-haryai/README.md",
-      "tarball": "https://github.com/Sunnyender-org/beeftv-plugins/releases/download/v0.3.6/beeftv-plugin-haryai-0.3.1.tgz",
-      "mirrorTarball": "https://cdn.jsdelivr.net/gh/Sunnyender-org/beeftv-plugins@v0.3.6/dist/beeftv-plugin-haryai-0.3.1.tgz",
-      "sha256": "0d1ac359b2ee14b84211b6335798cc27226fec48a7c2dd79a3aeacc33f506913",
-      "tags": [
-        "HaryAI",
-        "Seedance 2.5",
-        "Seedream",
-        "Nano Banana",
-        "DeepSeek",
-        "视频",
-        "图片"
       ]
     }
   ]
