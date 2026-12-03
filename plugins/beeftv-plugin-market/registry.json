@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-03",
   "builtins": [
     {
       "id": "beeftv-plugin-ll2",
@@ -306,6 +306,30 @@
         "画布节点",
         "商品主图",
         "助手工具"
+      ]
+    },
+    {
+      "id": "beeftv-plugin-haryai",
+      "packageName": "beeftv-plugin-haryai",
+      "name": "HaryAI",
+      "version": "0.3.1",
+      "description": "填一个 HaryAI API Key，一键把 HaryAI 的视频、图片和对话模型（Seedance 2.5、Seedream 5.5、Nano Banana、DeepSeek）同步到模型服务。",
+      "author": "HaryAI",
+      "category": "生成服务",
+      "recommended": false,
+      "repo": "https://github.com/Sunnyender-org/beeftv-plugins/tree/main/plugins/beeftv-plugin-haryai",
+      "readme": "https://raw.githubusercontent.com/Sunnyender-org/beeftv-plugins/main/plugins/beeftv-plugin-haryai/README.md",
+      "tarball": "https://github.com/Sunnyender-org/beeftv-plugins/releases/download/v0.3.6/beeftv-plugin-haryai-0.3.1.tgz",
+      "mirrorTarball": "https://cdn.jsdelivr.net/gh/Sunnyender-org/beeftv-plugins@v0.3.6/dist/beeftv-plugin-haryai-0.3.1.tgz",
+      "sha256": "0d1ac359b2ee14b84211b6335798cc27226fec48a7c2dd79a3aeacc33f506913",
+      "tags": [
+        "HaryAI",
+        "Seedance 2.5",
+        "Seedream",
+        "Nano Banana",
+        "DeepSeek",
+        "视频",
+        "图片"
       ]
     }
   ]
