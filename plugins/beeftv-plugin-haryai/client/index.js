@@ -1,7 +1,7 @@
 // BeefTV plugin: a HaryAI API key in, every HaryAI model out in
 // 设置 → 模型服务, as one channel.
 
-import { CHANNEL_ID, buildChannel, loadModels } from "./profiles.js";
+import { BASE_URL, CHANNEL_ID, buildChannel, loadModels } from "./profiles.js";
 
 const KEYS_URL = "https://haryai.com/zh/dashboard";
 
@@ -10,21 +10,20 @@ export function activate(host) {
   const h = React.createElement;
 
   function Settings() {
-    const existing = React.useMemo(() => {
-      try {
-        return (host.channels?.list?.() || []).find((c) => c.id === CHANNEL_ID);
-      } catch {
-        return undefined;
-      }
-    }, []);
+    const channels = host.channels;
+    let existing;
+    try {
+      existing = channels?.list().find((channel) => channel.id === CHANNEL_ID);
+    } catch {
+      // The settings panel remains usable if the host denies channel access.
+    }
     const [apiKey, setApiKey] = React.useState("");
     const [busy, setBusy] = React.useState(false);
-    const [status, setStatus] = React.useState(
-      existing?.hasApiKey ? `已连接，${existing.models?.length || 0} 个模型` : "",
-    );
+    const [status, setStatus] = React.useState("");
     const [error, setError] = React.useState("");
 
     const sync = async () => {
+      if (busy) return;
       const key = apiKey.trim();
       if (!key && !existing?.hasApiKey) {
         setError("请填写 HaryAI API Key");
@@ -32,20 +31,34 @@ export function activate(host) {
       }
       setBusy(true);
       setError("");
+      setStatus("");
       try {
-        const models = await loadModels();
-        const channel = buildChannel({ apiKey: key, models, existing });
-        if (!key) {
-          // Re-sync with the key already saved.
-          delete channel.apiKey;
-          channel.hasApiKey = true;
+        let allowedIds = existing?.models ?? [];
+        if (key) {
+          if (!channels?.fetchCatalog) {
+            setError("请更新 BeefTV 后验证 HaryAI API Key");
+            return;
+          }
+          try {
+            const result = await channels.fetchCatalog({ baseUrl: BASE_URL, apiKey: key, apiFormat: "openai" });
+            allowedIds = result.models;
+          } catch (err) {
+            setError(err?.reason === "catalog_auth_failed" ? "HaryAI API Key 无效或缺少访问权限，请在账户页核对" : "无法验证 HaryAI API Key，请检查密钥和网络后重试");
+            return;
+          }
         }
-        await host.channels.upsert(channel);
+        const models = await loadModels();
+        const channel = buildChannel({ apiKey: key, models, allowedIds, existing });
+        if (!channel) {
+          setError("该 HaryAI API Key 暂无可同步的模型，请在账户页核对权限");
+          return;
+        }
+        await channels.upsert(channel);
         setApiKey("");
-        setStatus(`已同步 ${channel.models.length} 个模型到「设置 → 模型服务」的 HaryAI 渠道`);
+        setStatus(`已同步 ${channel.models.length} 个模型到 HaryAI 渠道`);
         host.ui?.notify?.("HaryAI 模型已同步", "success");
-      } catch (err) {
-        setError(err instanceof Error ? err.message : "同步失败");
+      } catch {
+        setError("无法保存 HaryAI 渠道，请重试");
       } finally {
         setBusy(false);
       }
@@ -79,8 +92,8 @@ export function activate(host) {
         },
         busy ? "同步中…" : "保存并同步模型",
       ),
-      status ? h("div", { style: { fontSize: 12, opacity: 0.8 } }, status) : null,
-      error ? h("div", { style: { fontSize: 12, color: "#dc2626" } }, error) : null,
+      (status || existing?.hasApiKey) ? h("div", { role: "status", style: { fontSize: 12, opacity: 0.8 } }, status || "已保存 HaryAI API Key") : null,
+      error ? h("div", { role: "alert", style: { fontSize: 12, color: "#dc2626" } }, error) : null,
     );
   }
 

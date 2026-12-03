@@ -8,11 +8,11 @@
 | 图片 | Seedream 5.5、Nano Banana 2.1、Nano Banana 2 | Seedream 8 折，Nano Banana 5 折 |
 | 对话 | DeepSeek V4.1 Flash、DeepSeek V4 Pro（可当创作助手的模型） | 官方价 45 折 |
 
-模型清单在同步时从 https://haryai.com/models.json 读取，HaryAI 上新模型后点一次「保存并同步模型」就有。
+首次保存或更换密钥时，BeefTV 会向 HaryAI 验证 API Key，只导入该密钥可用的模型。已保存密钥时，可直接同步已有模型的资料。要导入新上线的模型，再输入一次 API Key 并同步。
 
 ## 安装
 
-1. BeefTV 打开「插件」，点「安装」，在「npm 插件包」里填 `beeftv-plugin-haryai`，确认安装。
+1. 在 BeefTV 的插件市场找到 HaryAI，然后安装。
 2. 在插件列表里找到 HaryAI，点「设置」。
 3. 填 [HaryAI 账户页](https://haryai.com/zh/dashboard?utm_source=github&utm_medium=readme&utm_campaign=beeftv-plugin-haryai) 里的 API Key，点「保存并同步模型」。
 

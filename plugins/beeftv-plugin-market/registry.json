@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-03",
   "builtins": [
     {
       "id": "beeftv-plugin-ll2",
       "packageName": "beeftv-plugin-ll2",
       "name": "LL2 算力与视频渠道",
-      "version": "1.1.1",
-      "description": "LL2 (DMC) 算力与视频渠道官方内置插件，支持 DeepSeek V4.1、Wan 3.0、Seedance 2.0/2.5、Vidu Q3、MiniMax H3、Super Vega 1.0/1.5 与 Auto HD 超分。",
+      "version": "1.2.0",
+      "description": "LL2 (DMC) 算力与视频渠道官方内置插件，支持 DeepSeek V4.1、MAGI-2、Wan 3.0、Seedance 2.0/2.5、Vidu Q3、MiniMax H3、Super Vega 1.0/1.5 与 Auto HD 超分。",
       "author": "BeefTV",
       "category": "channel",
       "partner": true,
@@ -20,13 +20,14 @@
       "repo": "https://github.com/Sunnyender-org/beeftv-plugins/tree/main/plugins/beeftv-plugin-ll2",
       "homepage": "https://hub.ll2.cn?p=rw6t",
       "readme": "https://raw.githubusercontent.com/Sunnyender-org/beeftv-plugins/main/plugins/beeftv-plugin-ll2/README.md",
-      "tarball": "https://github.com/Sunnyender-org/beeftv-plugins/releases/download/v0.3.2/beeftv-plugin-ll2-1.1.1.tgz",
-      "mirrorTarball": "https://cdn.jsdelivr.net/gh/Sunnyender-org/beeftv-plugins@v0.3.2/dist/beeftv-plugin-ll2-1.1.1.tgz",
-      "sha256": "1612de8278fb918791b104d7927f3af4cf40c7e96797d493c9ebe61cdb68198b",
+      "tarball": "https://github.com/Sunnyender-org/beeftv-plugins/releases/download/v0.3.5/beeftv-plugin-ll2-1.2.0.tgz",
+      "mirrorTarball": "https://cdn.jsdelivr.net/gh/Sunnyender-org/beeftv-plugins@v0.3.5/dist/beeftv-plugin-ll2-1.2.0.tgz",
+      "sha256": "d3be40c3c85d9e7270afdbd88a9d8fe891ac3e1d0a5777ecd96fe0ec04c93139",
       "tags": [
         "beeftv-plugin",
         "ll2",
         "video",
+        "magi-2",
         "wan",
         "seedance"
       ]
@@ -186,30 +187,6 @@
       ]
     },
     {
-      "id": "beeftv-plugin-haryai",
-      "packageName": "beeftv-plugin-haryai",
-      "name": "HaryAI",
-      "version": "0.1.0",
-      "description": "填一个 HaryAI API Key，一键把 HaryAI 的视频、图片和对话模型（Seedance 2.5、Seedream 5.5、Nano Banana、DeepSeek）同步到模型服务。",
-      "author": "HaryAI",
-      "category": "生成服务",
-      "recommended": false,
-      "repo": "https://github.com/Sunnyender-org/beeftv-plugins/tree/main/plugins/beeftv-plugin-haryai",
-      "readme": "https://raw.githubusercontent.com/Sunnyender-org/beeftv-plugins/main/plugins/beeftv-plugin-haryai/README.md",
-      "tarball": "https://github.com/Sunnyender-org/beeftv-plugins/releases/download/v0.3.5/beeftv-plugin-haryai-0.1.0.tgz",
-      "mirrorTarball": "https://cdn.jsdelivr.net/gh/Sunnyender-org/beeftv-plugins@v0.3.5/dist/beeftv-plugin-haryai-0.1.0.tgz",
-      "sha256": "59f561ffb581c06bc29de0da499ec6d50945f2c71275a4408e1b91b320e6a987",
-      "tags": [
-        "HaryAI",
-        "Seedance 2.5",
-        "Seedream",
-        "Nano Banana",
-        "DeepSeek",
-        "视频",
-        "图片"
-      ]
-    },
-    {
       "id": "beeftv-plugin-prompt-optimizer",
       "packageName": "beeftv-plugin-prompt-optimizer",
       "name": "AI 提示词优化器",
@@ -329,6 +306,30 @@
         "画布节点",
         "商品主图",
         "助手工具"
+      ]
+    },
+    {
+      "id": "beeftv-plugin-haryai",
+      "packageName": "beeftv-plugin-haryai",
+      "name": "HaryAI",
+      "version": "0.3.1",
+      "description": "填一个 HaryAI API Key，一键把 HaryAI 的视频、图片和对话模型（Seedance 2.5、Seedream 5.5、Nano Banana、DeepSeek）同步到模型服务。",
+      "author": "HaryAI",
+      "category": "生成服务",
+      "recommended": false,
+      "repo": "https://github.com/Sunnyender-org/beeftv-plugins/tree/main/plugins/beeftv-plugin-haryai",
+      "readme": "https://raw.githubusercontent.com/Sunnyender-org/beeftv-plugins/main/plugins/beeftv-plugin-haryai/README.md",
+      "tarball": "https://github.com/Sunnyender-org/beeftv-plugins/releases/download/v0.3.6/beeftv-plugin-haryai-0.3.1.tgz",
+      "mirrorTarball": "https://cdn.jsdelivr.net/gh/Sunnyender-org/beeftv-plugins@v0.3.6/dist/beeftv-plugin-haryai-0.3.1.tgz",
+      "sha256": "0d1ac359b2ee14b84211b6335798cc27226fec48a7c2dd79a3aeacc33f506913",
+      "tags": [
+        "HaryAI",
+        "Seedance 2.5",
+        "Seedream",
+        "Nano Banana",
+        "DeepSeek",
+        "视频",
+        "图片"
       ]
     }
   ]

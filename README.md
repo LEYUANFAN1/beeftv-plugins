@@ -35,7 +35,7 @@
 
 | 插件 ID | 名称 | 版本 | 说明 |
 | --- | --- | --- | --- |
-| `beeftv-plugin-haryai` | HaryAI | `0.1.0` | 填一个 HaryAI API Key，一键把 Seedance 2.5、Seedream 5.5、Nano Banana 和 DeepSeek 同步到模型服务 |
+| `beeftv-plugin-haryai` | HaryAI | `0.3.1` | 填一个 HaryAI API Key，一键把 Seedance 2.5、Seedream 5.5、Nano Banana 和 DeepSeek 同步到模型服务 |
 
 ### 开源社区插件（MIT，署名 `开源社区`）
 
